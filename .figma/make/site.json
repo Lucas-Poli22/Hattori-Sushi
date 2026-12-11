@@ -1,0 +1,10 @@
+{
+  "description": "Découvrez Hattori Sushi à Château-Gontier grâce à sa présentation, son menu, sa galerie, ses horaires et coordonnées, sa localisation et des informations sur son équipe.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
