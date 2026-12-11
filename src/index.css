@@ -197,6 +197,7 @@ footer { align-items: center; background: #171714; color: #8e887f; display: flex
 .fine-creators > span { letter-spacing: .12em; text-transform: uppercase; }
 .fine-creators > div { align-items: center; color: #99938b; display: flex; gap: 6px; }
 .fine-creators img { border-radius: 50%; filter: grayscale(100%); height: 24px; object-fit: cover; object-position: top; width: 24px; }
+.fine-creators img.creator-jules { object-position: center 42%; }
 .fine-creators strong { font-size: 8px; font-weight: 500; white-space: nowrap; }
 .fine-legal { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: flex-end; }
 .fine-legal button { background: none; border: 0; color: #8e887f; cursor: pointer; font-size: 8px; letter-spacing: .09em; padding: 0; text-decoration: underline; text-decoration-color: #49453f; text-underline-offset: 4px; text-transform: uppercase; }

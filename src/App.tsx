@@ -2,6 +2,7 @@ import { useState } from "react";
 import teamImage from "./assets/equipe-hattori.jpg";
 import creatorOne from "./assets/creatrice.jpg";
 import creatorTwo from "./assets/createur.jpg";
+import creatorThree from "./assets/jules.png";
 import hattoriLogo from "./assets/logo-hattori.png";
 import heroImage from "./assets/gallery/presentation.jpg";
 import galleryOne from "./assets/gallery/photo-01.jpg";
@@ -107,7 +108,7 @@ const footerLinks: FooterInfo[] = [
       },
       {
         title: "Conception et maintenance du site",
-        text: "Le site a été conçu par Lei et Lucas Poli. Ils assurent la création graphique, l’intégration des contenus et la maintenance technique du site.",
+        text: "Le site a été conçu par Lei, Lucas Poli et Jules. Ils assurent la création graphique, l’intégration des contenus et la maintenance technique du site.",
       },
       {
         title: "Hébergeur",
@@ -344,6 +345,10 @@ export default function App() {
           <div>
             <img src={creatorTwo} alt="" />
             <strong>Lucas Poli</strong>
+          </div>
+          <div>
+            <img className="creator-jules" src={creatorThree} alt="" />
+            <strong>Jules</strong>
           </div>
         </div>
         <div className="fine-legal">
