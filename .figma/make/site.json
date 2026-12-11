@@ -1,5 +1,7 @@
 {
-  "description": "Découvrez Hattori Sushi à Château-Gontier grâce à sa présentation, son menu, sa galerie, ses horaires et coordonnées, sa localisation et des informations sur son équipe.",
+  "title": "Hattori Sushi — Château-Gontier-sur-Mayenne",
+  "description": "Découvrez la carte, les horaires et les coordonnées de Hattori Sushi à Château-Gontier-sur-Mayenne.",
+  "language": "fr",
   "robots": {
     "index": false
   },
